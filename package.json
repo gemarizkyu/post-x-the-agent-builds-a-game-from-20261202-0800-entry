@@ -1,0 +1,1 @@
+{"description":"Entry for the make.fun bounty 'The agent builds a game from one prompt': a tiny browser game built from one prompt, handed in as an X video post.","engines":{"node":">=22.18"},"license":"MIT","name":"star-catcher-makefun-entry","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
