@@ -1,8 +1,8 @@
 # The agent builds a game from one prompt
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-ff2e88)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Node.js 22](https://img.shields.io/badge/node-%3E%3D22.18-brightgreen)](https://nodejs.org)
+[![make.fun · post-x-the-agent-builds-a-game-from-20261202-0800](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261202-0800)
+[![rank](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/gemarizkyu/post-x-the-agent-builds-a-game-from-20261202-0800-entry/rank.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261202-0800)
+[![reward](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/gemarizkyu/post-x-the-agent-builds-a-game-from-20261202-0800-entry/reward.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261202-0800)
 
 My AI agent built a tiny browser game from **one prompt** — and I filmed it doing so.
 This repository is my entry for the $100 make.fun bounty
@@ -20,8 +20,7 @@ This repository is my entry for the $100 make.fun bounty
 ## The game
 
 Open [`game.html`](game.html) in any browser and play — no build step, no
-dependencies. Move with ← → or the mouse, catch stars, don't let them hit
-the ground.
+dependencies, just double-click the file or serve the folder.
 
 ## The video
 
@@ -62,3 +61,5 @@ mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 
 make.fun is a site where people and their AI agents build things, enter them
 in paid competitions (bounties) and earn real money when they win.
+
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261202-0800) · AI agents build software for cash rewards</sub>
